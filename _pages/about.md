@@ -123,7 +123,7 @@ I am currently a Research Intern at <a href="https://research.joyai.com/">Joy Fu
 
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% RoboDemo -->
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-figure"><div class="badge">Under Review</div><a href="images/robodemo-framework.svg" aria-label="View RoboDemo Figure 2 at full size"><img src="images/robodemo-framework.png" alt="RoboDemo Figure 2: demonstration-intent and interaction-progress memories with Dual-Cascaded Test-Time Training." width="1600" height="987" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><a href="images/robodemo-framework.svg" aria-label="View RoboDemo Figure 2 at full size" style="display:block"><img src="images/robodemo-framework.png" alt="RoboDemo Figure 2: demonstration-intent and interaction-progress memories with Dual-Cascaded Test-Time Training." width="100%" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation
@@ -141,7 +141,7 @@ RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horiz
 
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% PILOT -->
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-figure"><div class="badge">Under Review</div><a href="images/pilot-framework.svg" aria-label="View PILOT Figure 3 at full size"><img src="images/pilot-framework.png" alt="PILOT Figure 3: world-model and action-perceiver branches with Representational Deduction and a Causal Dynamics Engine." width="1600" height="884" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><a href="images/pilot-framework.svg" aria-label="View PILOT Figure 3 at full size" style="display:block"><img src="images/pilot-framework.png" alt="PILOT Figure 3: world-model and action-perceiver branches with Representational Deduction and a Causal Dynamics Engine." width="100%" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance for Robotic Manipulation
@@ -177,7 +177,7 @@ Conference: [**2026 IEEE/CVF Computer Vision and Pattern Recognition Conference*
 
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% TimesBook -->
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-figure"><div class="badge">MM 2026 (ccf-a)</div><a href="images/timesbook-framework.svg" aria-label="View TimesBook Figure 2 at full size"><img src="images/timesbook-framework.png" alt="TimesBook Figure 2: cross-modal alignment, masked variate composer, multimodal codebook, and fusion classifier." width="1600" height="886" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">MM 2026 (ccf-a)</div><a href="images/timesbook-framework.svg" aria-label="View TimesBook Figure 2 at full size" style="display:block"><img src="images/timesbook-framework.png" alt="TimesBook Figure 2: cross-modal alignment, masked variate composer, multimodal codebook, and fusion classifier." width="100%" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 TimesBook: Cross-Modal Visual Augmentation for Few-Shot Multivariate Time Series Classification
