@@ -34,7 +34,8 @@ with a raster or Python plotting workflow.
 
 PNG thumbnails are exported from the SVGs at 1600 px wide on white.
 The thumbnails link to their full-resolution vector sources. Status badges
-are HTML overlays in a reserved strip above the figure, not burned into it.
+are HTML overlays on the figure image, matching the other paper entries, not
+burned into it.
 
 Example export:
 
