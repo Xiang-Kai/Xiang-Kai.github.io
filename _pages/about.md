@@ -28,10 +28,46 @@ Over the past period of time (2022-2024), I focus on problems in time series ana
 My current research focuses on embodied intelligence, including Vision-Language-Action (VLA) models, World Action Models (WAMs), and long-horizon embodied agents:
 
 - *Unifying visual perception and action control through an implicit visual chain-of-thought, as **VITA** [2025].*
-- *Bridging world-action modeling and latent motion semantics through Motion Chain-of-Thought, as **PILOT [2026]**.*
-- *Learning from demonstration context while tracking execution progress for long-horizon manipulation, as **RoboDemo [2026]**.*
+- *Bridging world-action modeling and latent motion semantics through Motion Chain-of-Thought, as **PILOT** [2026].*
+- *Learning from demonstration context while tracking execution progress for long-horizon manipulation, as **RoboDemo** [2026].*
 
-I am currently a Research Intern at <a href="https://research.joyai.com/">Joy Future Academy, JD</a>, Shenzhen. For research discussions and collaboration, please feel free to contact me at **xiangkai.ma@smail.nju.edu.cn**.
+I recently completed a Research Internship at <a href="https://research.joyai.com/">Joy Future Academy, JD</a>, Shenzhen (Mar. 2026–Nov. 2026), where I contributed to the development of the JoyRA 0.5 embodied foundation model and explored end-to-end policy architectures.
+
+My future research interests include in-context learning and embodied foundation models. Building on our explorations in RoboDemo, I hope to extend ICL from end-to-end policies to the broader robot-use-agent setting. I am seeking further internship opportunities; if my research interests align with yours, please feel free to contact me at **xiangkai.ma@smail.nju.edu.cn**.
+
+<span class="anchor" id="research-overview"></span>
+
+# Research Overview
+
+<div class="research-loop" data-active-stage="policy">
+  <div class="research-intro">
+    <p class="research-lead">My work asks how robot policies can carry useful context forward: from physical dynamics, to demonstration intent, to their own interaction history. This progression has led me through three connected directions.</p>
+    <div class="research-stage-copy">
+      <section><h2><span>01</span> Latent actions in policies</h2><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> aligns visual dynamics and robot actions in a shared latent codebook, using future-frame and action decoding to learn motion-aware representations. <a href="https://pilot-wam-2026.github.io/">PILOT</a> then uses future-state supervision to learn Motion-CoT tokens, separating high-level state transitions from fine-grained trajectory generation in WAMs.</p></section>
+      <section><h2><span>02</span> In-context policy learning</h2><p><a href="https://robodemo-2027.github.io/">RoboDemo</a> brings demonstration context into long-horizon control. A reference video supplies persistent procedural intent, while online observations, robot states, and executed actions track actual progress. Separate test-time memories help the policy adapt when execution diverges from the demonstration.</p></section>
+      <section><h2><span>03</span> Toward robot-use agents</h2><p>Next, I hope to extend ICL beyond end-to-end policies to robot-use agents. I want to explore how agents can learn task-specific strategies from context, evaluate their outcomes, and improve subsequent decisions through recursive self-improvement (RSI).</p></section>
+    </div>
+    <div class="research-controls" hidden><button type="button" class="research-play" aria-pressed="false">▶ Play the loop</button><button type="button" class="research-next">Next stage →</button></div>
+  </div>
+  <div class="research-map" role="group" aria-label="Explore three connected research stages">
+    <svg class="research-connections" viewBox="0 0 760 570" style="fill:none" aria-hidden="true" focusable="false">
+      <defs><marker id="research-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" /></marker></defs>
+      <circle class="research-track" cx="380" cy="295" r="190" />
+      <path class="research-edge research-edge-policy" d="M 199.299 353.713 A 190 190 0 0 1 340.497 109.152" marker-end="url(#research-arrow)" />
+      <path class="research-edge research-edge-icl" d="M 419.503 109.152 A 190 190 0 0 1 560.701 353.713" marker-end="url(#research-arrow)" />
+      <path class="research-edge research-edge-agent" d="M 521.198 422.135 A 190 190 0 0 1 238.802 422.135" marker-end="url(#research-arrow)" />
+    </svg>
+    <button type="button" class="research-node research-node-policy is-active" data-research-stage="policy" aria-pressed="true" aria-controls="research-detail-policy"><span class="research-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="7" width="10" height="9" rx="2"/><rect x="19" y="16" width="10" height="9" rx="2"/><path d="M12 11c6-1 8 2 9 6M21 17l-3-2m3 2-1-4M20 22c-6 2-8-2-9-6M11 16l3 2m-3-2 1 4"/></svg></span><span class="research-node-number">01</span><strong>Latent actions</strong><small>VITA · PILOT</small></button>
+    <button type="button" class="research-node research-node-icl" data-research-stage="icl" aria-pressed="false" aria-controls="research-detail-icl"><span class="research-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="6" width="11" height="15" rx="2"/><path d="m7 11 4 2.5-4 2.5zM18 8h11M18 13h8M18 18h11M8 26h17m-3-3 3 3-3 3"/></svg></span><span class="research-node-number">02</span><strong>Policy ICL</strong><small>RoboDemo</small></button>
+    <button type="button" class="research-node research-node-agent" data-research-stage="agent" aria-pressed="false" aria-controls="research-detail-agent"><span class="research-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 27h24M8 27v-6l8-5-3-7M13 9l5-4 5 4-3 5M16 16l6 3 4-5M23 19l-2 5M23 19l4 2"/><circle cx="13" cy="9" r="2"/><circle cx="16" cy="16" r="2"/><path d="M25 6a8 8 0 0 1 3 7M28 13l-3-2m3 2 2-3"/></svg></span><span class="research-node-number">03</span><strong>Robot-use agents</strong><small>ICL + RSI · Future</small></button>
+    <div class="research-details">
+      <article id="research-detail-policy" data-stage-panel="policy"><h2>Latent actions in policies</h2><p>Explore transferring latent-action models into end-to-end policies, including VLA and WAM approaches.</p><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> · <a href="https://pilot-wam-2026.github.io/">PILOT</a></p></article>
+      <article id="research-detail-icl" data-stage-panel="icl" hidden><h2>ICL in policies</h2><p>Explore in-context learning from demonstrations in end-to-end policies for long-horizon manipulation.</p><p><a href="https://robodemo-2027.github.io/">RoboDemo</a></p></article>
+      <article id="research-detail-agent" data-stage-panel="agent" hidden><h2>ICL + RSI in agents</h2><p>Explore how in-context learning and recursive self-improvement can support robot-use agents.</p><p>Future research direction</p></article>
+    </div>
+  </div>
+  <span class="research-status" role="status" aria-live="polite"></span>
+</div>
 
 <span class="anchor" id="-educations"></span>
 
@@ -95,7 +131,7 @@ I am currently a Research Intern at <a href="https://research.joyai.com/">Joy Fu
 
 <ol class="experience-timeline experience-timeline--internship" aria-label="Internship timeline">
   <li class="experience-item">
-    <div class="experience-date"><time datetime="2026-04">Apr. 2026</time> &ndash; Present</div>
+    <div class="experience-date"><time datetime="2026-03">Mar. 2026</time> &ndash; <time datetime="2026-11">Nov. 2026</time></div>
     <div class="experience-content">
       <div class="experience-heading">
         <div>
@@ -104,7 +140,7 @@ I am currently a Research Intern at <a href="https://research.joyai.com/">Joy Fu
         </div>
         <div class="experience-logos"><img src="images/institutions/jd.png" alt="JD logo" class="institution-wordmark institution-wordmark--jd" loading="lazy"></div>
       </div>
-      <p class="experience-description">Conducting research on embodied foundation models and agents, with a focus on integrating World Action Models (WAMs) and Latent Action Models (LAMs) through motion-semantic reasoning (<a href="https://pilot-wam-2026.github.io/">PILOT</a>), and developing in-context learning and persistent demonstration-intent and execution-progress memories for long-horizon embodied models and agents (<a href="https://robodemo-2027.github.io/">RoboDemo</a>).</p>
+      <p class="experience-description">Contributed to the development of the JoyRA 0.5 embodied foundation model (<a href="https://joyai-ra-05.github.io/">project website</a>), and conducted architectural exploration and preliminary research on end-to-end policies.</p>
     </div>
   </li>
 </ol>
@@ -157,6 +193,18 @@ Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance f
 </div>
 </div>
 
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% JoyRA 0.5 -->
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><a href="images/joyra05-framework.png" aria-label="View JoyRA 0.5 framework figure at full size" style="display:block"><img src="images/joyra05-framework.png" alt="JoyRA 0.5 framework showing the JoyAI-RA architecture." width="100%" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment
+
+JoyAI-RA Team
+
+[**Project & Website**](https://joyai-ra-05.github.io/)
+</div>
+</div>
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% VITA -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 (ccf-a)</div><img src='images/vita.PNG' alt="sym" width="100%"></div></div>
