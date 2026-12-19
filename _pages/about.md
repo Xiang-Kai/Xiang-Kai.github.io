@@ -146,6 +146,8 @@ My future research interests include in-context learning and embodied foundation
 </ol>
 
 # 🔥 News
+- *2027.12*: &nbsp;🎉🎉 Our 3 papers have been accepted by International Conference on Learning Representations (ICLR27).
+- *2027.12*: &nbsp;🎉🎉 Our 1 paper has been accepted by AAAI Conference on Artificial Intelligence (AAAI27).
 - *2026.11*: &nbsp;🎉🎉 Our paper RoboDemo is now available, with the code and weights openly released ([project website](https://robodemo-2027.github.io/)).
 - *2026.07*: &nbsp;🎉🎉 Our paper PILOT is now available, with the code and weights openly released ([project website](https://pilot-wam-2026.github.io/)).
 - *2026.06*: &nbsp;🎉🎉 Our paper has been accepted by ACM Multimedia 2026 (MM 2026).
@@ -177,7 +179,7 @@ RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horiz
 
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% PILOT -->
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><a href="images/pilot-framework.svg" aria-label="View PILOT Figure 3 at full size" style="display:block"><img src="images/pilot-framework.png" alt="PILOT Figure 3: world-model and action-perceiver branches with Representational Deduction and a Causal Dynamics Engine." width="100%" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(ccfa)</div><a href="images/pilot-framework.svg" aria-label="View PILOT Figure 3 at full size" style="display:block"><img src="images/pilot-framework.png" alt="PILOT Figure 3: world-model and action-perceiver branches with Representational Deduction and a Causal Dynamics Engine." width="100%" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance for Robotic Manipulation
@@ -193,6 +195,42 @@ Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance f
 </div>
 </div>
 
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% learning-to-recover -->
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(ccfa)</div><a href="images/learning-to-recover-framework.png" aria-label="View learning-to-recover Figure 2 at full size" style="display:block"><img src="images/learning-to-recover-framework.png" alt="Learning to Recover: Iteratively Internalizing Agent Corrections into VLAs for Robotic Manipulation: framework overview (Figure 2)." width="100%" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+Learning to Recover: Iteratively Internalizing Agent Corrections into VLAs for Robotic Manipulation
+
+Junjie Wang, Zhihao Yuan, Sheng Xu, **Xiangkai Ma**, Yue Ma, Yunhan Tang, Yueru Luo, Ao Li, Guiliang Liu, Xu Yan, Zhen Li
+
+</div>
+</div>
+
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% sela-ttt -->
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(ccfa)</div><a href="images/sela-ttt-framework.png" aria-label="View sela-ttt Figure 2 at full size" style="display:block"><img src="images/sela-ttt-framework.png" alt="SELA-TTT: Semantically Modulated Test-Time Training for Vision-Language-Action Models: framework overview (Figure 2)." width="100%" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+SELA-TTT: Semantically Modulated Test-Time Training for Vision-Language-Action Models
+
+Runyi Zhao, Sheng Xu, Shaoyang Wang, **Xiangkai Ma**, Enda Xiang, Guiliang Liu
+
+</div>
+</div>
+
+<!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% follow-your-sticker -->
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027(ccfa)</div><a href="images/follow-your-sticker-framework.png" aria-label="View follow-your-sticker Figure 2 at full size" style="display:block"><img src="images/follow-your-sticker-framework.png" alt="Follow-Your-Sticker: Personal Object Binding for Fine-Grained VLA Manipulation via Closed-Loop Visual Prompting: framework overview (Figure 2)." width="100%" loading="lazy"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+Follow-Your-Sticker: Personal Object Binding for Fine-Grained VLA Manipulation via Closed-Loop Visual Prompting
+
+Kai Sun, Yue Ma, Bonan Li, Jiatao Chen, Zexuan Yan, **Xiangkai Ma**, Yingqing He, Hongyu Liu, Qifeng Chen
+
+</div>
+</div>
+
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% JoyRA 0.5 -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report</div><a href="images/joyra05-framework.png" aria-label="View JoyRA 0.5 framework figure at full size" style="display:block"><img src="images/joyra05-framework.png" alt="JoyRA 0.5 framework showing the JoyAI-RA architecture." width="100%" loading="lazy"></a></div></div>
@@ -205,6 +243,7 @@ JoyAI-RA Team
 [**Project & Website**](https://joyai-ra-05.github.io/)
 </div>
 </div>
+
 <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% VITA -->
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 (ccf-a)</div><img src='images/vita.PNG' alt="sym" width="100%"></div></div>
@@ -331,12 +370,16 @@ Conference: [**2024 IEEE 40th International Conference on Data Engineering**](ht
 </div>
 
 # 🎖 Honors and Awards
-- *2025* Academic Scholarship in NJU. 
-- *2024* Scholarship for Outstanding Graduate Students in NJU. 
-- *2023* Postgraduate Scholarship in NJU. 
-- *2022* Honors Bachelor's Degree in UESTC. 
+- *2026* **China Scholarship Council (CSC) State Scholarship Fund**.  
+  Visiting PhD in Nanyang Technological University of Singapore; 12 months; RMB 132,000.
+- *2026* **Jiangsu Graduate Research & Practice Innovation Program**.  
+  Project: Unified Multimodal Perception and Action for Robotic Manipulation; 12 months; RMB 15,000.
+- *2025* Academic Scholarship in NJU.
+- *2024* Scholarship for Outstanding Graduate Students in NJU.
+- *2023* Postgraduate Scholarship in NJU.
+- *2022* Honors Bachelor's Degree in UESTC.
 
 # 📞 Services
-- *Spring 2025*: Jiangsu Province Graduate Summer School (Interdisciplinary Big Data Mining Theory and Applications), NJU, Teaching Assistant
-- *Spring 2024*: Jiangsu Province Graduate Summer School (Interdisciplinary Big Data Mining Theory and Applications), NJU, Teaching Assistant
-- *Conference Reviewer*: AAAI 2026, ICLR 2026.
+- *Conference Reviewer*: AAAI 2026, ICLR 2026, AAAI 2027, ICLR 2027, CVPR 2027, ICML 2027.
+- *Journal Reviewer*: ACM Transactions on Knowledge Discovery from Data (ACM TKDD), IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE).
+- *Teaching Assistant*: Jiangsu Province Graduate Summer School (2024, 2025).
