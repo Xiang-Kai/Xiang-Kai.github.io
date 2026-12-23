@@ -43,7 +43,7 @@ My future research interests include in-context learning and embodied foundation
   <div class="research-intro">
     <p class="research-lead">My work asks how robot policies can carry useful context forward: from physical dynamics, to demonstration intent, to their own interaction history. This progression has led me through three connected directions.</p>
     <div class="research-stage-copy">
-      <section><h2><span>01</span> Latent actions in policies</h2><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> aligns visual dynamics and robot actions in a shared latent codebook, using future-frame and action decoding to learn motion-aware representations. <a href="https://pilot-wam-2026.github.io/">PILOT</a> then uses future-state supervision to learn Motion-CoT tokens, separating high-level state transitions from fine-grained trajectory generation in WAMs.</p></section>
+      <section><h2><span>01</span> Latent actions in policies</h2><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> aligns visual dynamics and robot actions in a shared latent codebook, using future-frame and action decoding to learn motion-aware representations. <a href="https://xiang-kai.github.io/pilot/">PILOT</a> then uses future-state supervision to learn Motion-CoT tokens, separating high-level state transitions from fine-grained trajectory generation in WAMs.</p></section>
       <section><h2><span>02</span> In-context policy learning</h2><p><a href="https://robodemo-2027.github.io/">RoboDemo</a> brings demonstration context into long-horizon control. A reference video supplies persistent procedural intent, while online observations, robot states, and executed actions track actual progress. Separate test-time memories help the policy adapt when execution diverges from the demonstration.</p></section>
       <section><h2><span>03</span> Toward robot-use agents</h2><p>Next, I hope to extend ICL beyond end-to-end policies to robot-use agents. I want to explore how agents can learn task-specific strategies from context, evaluate their outcomes, and improve subsequent decisions through recursive self-improvement (RSI).</p></section>
     </div>
@@ -61,7 +61,7 @@ My future research interests include in-context learning and embodied foundation
     <button type="button" class="research-node research-node-icl" data-research-stage="icl" aria-pressed="false" aria-controls="research-detail-icl"><span class="research-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="6" width="11" height="15" rx="2"/><path d="m7 11 4 2.5-4 2.5zM18 8h11M18 13h8M18 18h11M8 26h17m-3-3 3 3-3 3"/></svg></span><span class="research-node-number">02</span><strong>Policy ICL</strong><small>RoboDemo</small></button>
     <button type="button" class="research-node research-node-agent" data-research-stage="agent" aria-pressed="false" aria-controls="research-detail-agent"><span class="research-node-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 27h24M8 27v-6l8-5-3-7M13 9l5-4 5 4-3 5M16 16l6 3 4-5M23 19l-2 5M23 19l4 2"/><circle cx="13" cy="9" r="2"/><circle cx="16" cy="16" r="2"/><path d="M25 6a8 8 0 0 1 3 7M28 13l-3-2m3 2 2-3"/></svg></span><span class="research-node-number">03</span><strong>Robot-use agents</strong><small>ICL + RSI · Future</small></button>
     <div class="research-details">
-      <article id="research-detail-policy" data-stage-panel="policy"><h2>Latent actions in policies</h2><p>Explore transferring latent-action models into end-to-end policies, including VLA and WAM approaches.</p><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> · <a href="https://pilot-wam-2026.github.io/">PILOT</a></p></article>
+      <article id="research-detail-policy" data-stage-panel="policy"><h2>Latent actions in policies</h2><p>Explore transferring latent-action models into end-to-end policies, including VLA and WAM approaches.</p><p><a href="https://xiang-kai.github.io/vita-cvpr26.github.io/">VITA</a> · <a href="https://xiang-kai.github.io/pilot/">PILOT</a></p></article>
       <article id="research-detail-icl" data-stage-panel="icl" hidden><h2>ICL in policies</h2><p>Explore in-context learning from demonstrations in end-to-end policies for long-horizon manipulation.</p><p><a href="https://robodemo-2027.github.io/">RoboDemo</a></p></article>
       <article id="research-detail-agent" data-stage-panel="agent" hidden><h2>ICL + RSI in agents</h2><p>Explore how in-context learning and recursive self-improvement can support robot-use agents.</p><p>Future research direction</p></article>
     </div>
@@ -149,7 +149,7 @@ My future research interests include in-context learning and embodied foundation
 - *2027.12*: &nbsp;🎉🎉 Our 3 papers have been accepted by International Conference on Learning Representations (ICLR27).
 - *2027.12*: &nbsp;🎉🎉 Our 1 paper has been accepted by AAAI Conference on Artificial Intelligence (AAAI27).
 - *2026.11*: &nbsp;🎉🎉 Our paper RoboDemo is now available, with the code and weights openly released ([project website](https://robodemo-2027.github.io/)).
-- *2026.07*: &nbsp;🎉🎉 Our paper PILOT is now available, with the code and weights openly released ([project website](https://pilot-wam-2026.github.io/)).
+- *2026.07*: &nbsp;🎉🎉 Our paper PILOT is now available, with the code and weights openly released ([project website](https://xiang-kai.github.io/pilot/)).
 - *2026.06*: &nbsp;🎉🎉 Our paper has been accepted by ACM Multimedia 2026 (MM 2026).
 - *2026.02*: &nbsp;🎉🎉 Our paper has been accepted by IEEE Conference on Computer Vision and Pattern Recognition (CVPR26). 
 - *2026.01*: &nbsp;🎉🎉 Our paper has been accepted by ACM Transactions on Knowledge Discovery from Data (TKDD). 
@@ -188,10 +188,10 @@ Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance f
 
 [**Paper**](files/pilot.pdf) |
 [**arXiv**](https://arxiv.org/abs/2611.32241) |
-[**Demo & Website**](https://pilot-wam-2026.github.io/) |
-[**Project & Code**](https://github.com/pilot-wam-2026/pilot-code) |
+[**Demo & Website**](https://xiang-kai.github.io/pilot/) |
+[**Project & Code**](https://github.com/Xiang-Kai/pilot-code) |
 [**Model Weights**](https://huggingface.co/mxk1998/WM4A) |
-[**Release & Guides**](https://pilot-wam-2026.github.io/#resources)
+[**Release & Guides**](https://xiang-kai.github.io/pilot/#resources)
 </div>
 </div>
 
